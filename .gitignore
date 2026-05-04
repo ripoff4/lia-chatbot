@@ -1,0 +1,14 @@
+# 🔐 secrets
+.env
+.env.local
+
+# frontend
+node_modules/
+dist/
+
+# python
+__pycache__/
+*.pyc
+
+# misc
+.DS_Store
